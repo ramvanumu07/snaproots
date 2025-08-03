@@ -3,7 +3,7 @@
 **SnapRoots** is a heartfelt, static webpage built to honor the Vanumu family legacy. This project is not just code — it's a digital keepsake of emotion, memory, and meaning.
 
 ## 🌐 Live Demo
-> Visit the site: [SnapRoots](https://vanumufamily.netlify.app)
+> Visit the site: [SnapRoots](https://thevanumufamily.netlify.app)
 
 ---
 

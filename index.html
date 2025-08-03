@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SnapRoots</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="logo">SnapRoots</div>
+        <div class="nav-links">
+            <a href="#home" class="active">Portrait</a>
+            <a href="#members">Souls</a>
+            <a href="#journey">Chapters</a>
+            <a href="#special-place">Corner</a>
+            <a href="#elders">Echoes</a>
+            <a href="#memories">Surprise</a>
+            <a href="#thank-you">Thank You</a>
+        </div>
+        <div class="audio-control">
+            <button id="bgm-toggle"><i class="fas fa-volume-up"></i></button>
+        </div>
+    </nav>
+
+    <!-- Page 1: Homepage with Family Photo -->
+    <section id="home" class="page">
+        <div class="bg-video-container">
+            <video autoplay muted loop id="bg-video">
+                <source src="https://cdn.pixabay.com/video/2022/06/21/121602-724710304_small.mp4" type="video/mp4">
+            </video>
+            <div class="video-overlay"></div>
+        </div>
+        
+        <div class="content-wrapper" data-aos="fade-up">
+            <div class="family-name">The Vanumu Family</div>
+            <div class="family-tagline">Every smile, every tear — all kept alive in one place we call home</div>
+            
+            <div class="photo-frame" data-aos="zoom-in" data-aos-delay="300">
+                <img src="assets/images/family.jpg" alt="Vanumu Family Photo">
+                <div class="frame-overlay"></div>
+            </div>
+        </div>
+        
+        <!-- Added stars background container for home section -->
+        <div class="background-effect home-stars"></div>
+        
+        <audio id="background-music" loop>
+            <source src="assets/audio/bgm.mp3" type="audio/mpeg">
+        </audio>
+    </section>
+
+    <!-- Page 2: Family Members -->
+    <section id="members" class="page">
+        <div class="page-title" data-aos="fade-down">The Souls of Our Story</div>
+        
+        <div class="members-container">
+            <div class="member-card" data-aos="flip-left">
+                <div class="member-photo">
+                    <img src="assets/images/father.jpg" alt="John Vanumu">
+                </div>
+                <div class="member-info">
+                    <h3>Subramanyam</h3>
+                    <h4>Father & Protector</h4>
+                </div>
+            </div>
+            
+            <div class="member-card" data-aos="flip-left" data-aos-delay="100">
+                <div class="member-photo">
+                    <img src="assets/images/mother.png" alt="Sarah Vanumu">
+                </div>
+                <div class="member-info">
+                    <h3>Krishnaveni</h3>
+                    <h4>Mother & Heart</h4>
+                </div>
+            </div>
+            
+            <div class="member-card" data-aos="flip-left" data-aos-delay="200">
+                <div class="member-photo">
+                    <img src="assets/images/child1.png" alt="Emily Vanumu">
+                </div>
+                <div class="member-info">
+                    <h3>Deepika</h3>
+                    <h4>Eldest Daughter</h4>
+                </div>
+            </div>
+            
+            <div class="member-card" data-aos="flip-left" data-aos-delay="300">
+                <div class="member-photo">
+                    <img src="assets/images/child2.png" alt="Michael Vanumu">
+                </div>
+                <div class="member-info">
+                    <h3>Karthikeya</h3>
+                    <h4>Youngest Son</h4>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Added leaves background effect for members section -->
+        <div class="background-effect members-leaves"></div>
+    </section>
+
+    <!-- Page 3: Journey Timeline -->
+    <section id="journey" class="page">
+        <div class="page-title" data-aos="fade-down">Chapters of Our Journey</div>
+        
+        <div class="timeline">
+            <div class="timeline-item left" data-aos="fade-right">
+                <div class="timeline-date">1998</div>
+                <div class="timeline-content">
+                    <h3>Pelli Roju</h3>
+                    <div class="timeline-image-container">
+                        <img src="assets/images/memory1.png" alt="Our First Home">
+                    </div>
+                    <p>Under a simple mandap, with blessings of our elders and dreams in our eyes, we began our journey. No riches, just promises — to stand by each other through everything life brings.</p>
+                </div>
+            </div>
+            
+            <div class="timeline-item right" data-aos="fade-left">
+                <div class="timeline-date">2001</div>
+                <div class="timeline-content">
+                    <h3>Maa Yuvarani</h3>
+                    <div class="timeline-image-container">
+                        <img src="assets/images/memory2.png" alt="Family Trip to Kashmir">
+                    </div>
+                    <p>That first cry changed our world. Holding her tiny fingers, we felt strength we never knew we had. Every sleepless night, every first word — she made us parents, and our lives meaningful.</p>
+                </div>
+            </div>
+            
+            <div class="timeline-item left" data-aos="fade-right">
+                <div class="timeline-date">2002</div>
+                <div class="timeline-content">
+                    <h3>Maa Illu</h3>
+                    <div class="timeline-image-container">
+                        <img src="assets/images/memory3.png" alt="Emily's Graduation">
+                    </div>
+                    <p>We moved into a modest house. The walls were empty, but our hearts were full. Together, we painted the rooms, cooked our first meal, and turned it into a home filled with laughter and lessons.</p>
+                </div>
+            </div>
+            
+            <div class="timeline-item right" data-aos="fade-left">
+                <div class="timeline-date">2004</div>
+                <div class="timeline-content">
+                    <h3>Babbuthalli</h3>
+                    <div class="timeline-image-container">
+                        <img src="assets/images/memory4.png" alt="25th Anniversary Celebration">
+                    </div>
+                    <p>With him, our family felt whole. His arrival brought joy to his sister, who promised to protect him forever. The home echoed with new giggles, scattered toys, and double the love.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item left" data-aos="fade-right">
+                <div class="timeline-date">2006</div>
+                <div class="timeline-content">
+                    <h3>Tirumala Dharshanam</h3>
+                    <div class="timeline-image-container">
+                        <img src="assets/images/memory5.png" alt="Our First Home">
+                    </div>
+                    <p>With two kids in hand and bags full of prasadam, we climbed the sacred steps. It wasn’t just a trip, but a moment of peace, prayer, and gratitude for the life we were building.</p>
+                </div>
+            </div>
+            
+            <div class="timeline-item right" data-aos="fade-left">
+                <div class="timeline-date">2016</div>
+                <div class="timeline-content">
+                    <h3>Tough Times</h3>
+                    <div class="timeline-image-container">
+                        <img src="assets/images/memory6.png" alt="Family Trip to Kashmir">
+                    </div>
+                    <p>When father fell sick, everything paused. But we stayed strong — shared duties, wiped tears silently, and prayed together. That year taught us that real wealth is the family that stands beside you.</p>
+                </div>
+            </div>
+            
+            <div class="timeline-item left" data-aos="fade-right">
+                <div class="timeline-date">2018</div>
+                <div class="timeline-content">
+                    <h3>First Flight</h3>
+                    <div class="timeline-image-container">
+                        <img src="assets/images/memory7.png" alt="Emily's Graduation">
+                    </div>
+                    <p>She left for college — first time away from home. The empty chair at the dining table felt heavy. But every call, every photo of her new life reminded us of the dreams we nurtured.</p>
+                </div>
+            </div>
+            
+            <div class="timeline-item right" data-aos="fade-left">
+                <div class="timeline-date">2018</div>
+                <div class="timeline-content">
+                    <h3>A Moment of Pride</h3>
+                    <div class="timeline-image-container">
+                        <img src="assets/images/memory8.png" alt="25th Anniversary Celebration">
+                    </div>
+                    <p>He won first prize in the state-level quiz. We all screamed, cried, and hugged like kids. Seeing him shine made every sacrifice worth it. The trophy still sits in the showcase — with pride.</p>
+                </div>
+            </div>
+            
+            <div class="timeline-item left" data-aos="fade-right">
+                <div class="timeline-date">2021</div>
+                <div class="timeline-content">
+                    <h3>Lockdown Diaries</h3>
+                    <div class="timeline-image-container">
+                        <img src="assets/images/memory9.png" alt="Emily's Graduation">
+                    </div>
+                    <p>The world outside stopped, but inside, we lived more. We cooked together, played cards, shared old stories, and realized — sometimes, slowing down brings us closer than ever.</p>
+                </div>
+            </div>
+            
+            <div class="timeline-item right" data-aos="fade-left">
+                <div class="timeline-date">2023</div>
+                <div class="timeline-content">
+                    <h3>Farewell to Ammamma</h3>
+                    <div class="timeline-image-container">
+                        <img src="assets/images/memory10.jpg" alt="25th Anniversary Celebration">
+                    </div>
+                    <p>She was the soul of our home. Losing her felt like losing a piece of ourselves. But she left us with stories, warmth, and strength — which now live in every corner of our hearts.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Added bubbles background effect for journey section -->
+        <div class="background-effect journey-bubbles"></div>
+    </section>
+
+    <!-- Page 4: Heart of the House -->
+    <section id="special-place" class="page">
+        <div class="page-title" data-aos="fade-down">Our Corner of Comfort</div>
+        
+        <div class="special-place-container" data-aos="zoom-in">
+            <div class="special-place-image">
+                <img src="./assets/images/heart-of-the-house.jpg" alt="Our Kitchen Table">
+            </div>
+            
+            <div class="special-place-description">
+                <h3>The Kitchen Table</h3>
+                <p>This simple wooden table isn’t just furniture — it’s a living memory. It’s where the day began with Amma’s hot filter coffee and ended with Appa’s gentle advice after dinner.
+It’s where report cards were opened with trembling hands, where siblings argued over the last laddu, and where elders shared stories of the past. It heard our laughter, witnessed our tears, and celebrated every milestone.
+This table wasn’t just in the center of our home — it was the center of our hearts.</p>
+                
+                <div class="special-moments">
+                    <div class="moment">
+                        <i class="fas fa-birthday-cake"></i>
+                        <p>From first birthdays to golden anniversaries, the table was the stage. Homemade cakes, laughter, and the chorus of “Happy Birthday” echoing — every celebration began here.</p>
+                    </div>
+                    
+                    <div class="moment">
+                        <i class="fas fa-book-open"></i>
+                        <p>It’s where we learned life lessons between meals. From school homework to grandma’s folk tales, the table turned into a classroom of memories and values.</p>
+                    </div>
+                    
+                    <div class="moment">
+                        <i class="fas fa-utensils"></i>
+                        <p>Every Sunday, the kitchen filled with familiar aromas. Mom’s secret rasam, dad’s special chai, and those family recipes that travel across generations — all served right here.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Added light particles background effect for special place section -->
+        <div class="background-effect special-place-particles"></div>
+    </section>
+
+    <!-- Page 5: Elders Audio -->
+    <section id="elders" class="page">
+        <div class="page-title" data-aos="fade-down">Timeless Words</div>
+        
+        <div class="elders-container" data-aos="fade-up">
+            <div class="elder-photo">
+                <img src="assets/images/elder.jpg" alt="Grandmother">
+            </div>
+            
+            <div class="audio-player">
+                <div class="player-message">"Listen to the wisdom of our beloved elders, preserved forever in their own words."</div>
+                
+                <div class="audio-controls">
+                    <div class="audio-track">
+                        <div class="track-title">"Memories of Childhood"</div>
+                        <div class="audio-wrapper">
+                            <button class="play-btn" data-audio="grandma-stories"><i class="fas fa-play"></i></button>
+                            <div class="progress-bar">
+                                <div class="progress"></div>
+                            </div>
+                            <div class="timestamp">0:00 / 0:00</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Added vintage paper background effect for elders section -->
+        <div class="background-effect elders-vintage-paper"></div>
+        
+        <audio id="grandma-stories" src="assets/audio/audio.mp3"></audio>
+        <audio id="grandma-advice" src="assets/audio/grandma-advice.mp3"></audio>
+        <audio id="love-story" src="assets/audio/love-story.mp3"></audio>
+    </section>
+
+    <!-- Page 6: Dedicated to Website Buyer -->
+    <section id="memories" class="page">
+        <div class="page-title" data-aos="fade-down">For You, With All Our Heart</div>
+        
+        <div class="memories-container">
+            <div class="memory-intro" data-aos="fade-up">
+                <p>This page is dedicated to our beloved mother – a woman who holds the family together with silent strength, endless patience, and boundless love. These are the words she always carried in her heart, now finally shared…</p>
+            </div>
+            
+            <div class="memory-gallery">
+                <div class="memory-item" data-aos="flip-up">
+                    <div class="memory-description">
+                        <h4>Srivaru</h4>
+                        <p>There were days I felt tired, overwhelmed, and even invisible. But in those quiet moments, I’d catch your glance—filled with understanding and calm—and I knew I wasn't alone. You've been my strength in silence, my partner in chaos, and the only one who made the weight of life feel lighter. I may not say this often, but thank you—for the small things, the big things, and everything in between.</p>
+                    </div>
+                </div>
+                
+                <div class="memory-item" data-aos="flip-up" data-aos-delay="100">
+                    <div class="memory-description">
+                        <h4>Amma Nanna</h4>
+                        <p>I may not have hugged you enough or said 'thank you' nearly as much as you deserved. But not a single day passes without me remembering your sacrifices. You gave me roots to stay grounded and wings to dream. I’ve built a life, but I carry your lessons in every corner of it. This moment, through this page, is my chance to say—I am everything I am because of you.</p>
+                    </div>
+                </div>
+                
+                <div class="memory-item" data-aos="flip-up" data-aos-delay="200">
+                    <div class="memory-description">
+                        <h4>Atthamma Mavayya</h4>
+                        <p>When I joined your family, I was afraid—of expectations, of not being enough. But you welcomed me with warmth, treated me like your own, and made your traditions mine. In your eyes, I found respect. In your stories, I found belonging. I never said it before, but I treasure being a part of you. Thank you for embracing me with open arms and open hearts.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="personal-message" data-aos="fade-up">
+                <div class="message-title">A Message From Us</div>
+                <div class="message-content">
+                    <p>While designing this page, I got a glimpse into a love so deep it doesn't always find words. As your storyteller, I could feel how this mother values every bond—her quiet gratitude, her unspoken pride, and her immense love for each role she plays. She didn’t just describe people; she described pieces of her soul stitched into her family. If you're reading this, know that this website isn’t just digital—it's alive with memories, emotions, and the love of someone who never stopped caring, even when no one noticed. That’s the heart of this family, and it was an honor to help shape it.
+Let me know if you'd like me to adjust the tone (more poetic, simpler, etc.) or write variations for different kinds of clients (e.g., father, grandparents, kids).</p>    
+                </div>
+                <div class="message-signature">
+                    With all our love,<br>
+                    SnapRoots
+                </div>
+            </div>
+        </div>
+        
+        <!-- Added polaroid frames background effect for memories section -->
+        <div class="background-effect memories-polaroid"></div>
+    </section>
+
+    <!-- Page 7: Thank You Note -->
+    <section id="thank-you" class="page">
+        <div class="thank-you-container" data-aos="zoom-in">
+            <div class="thank-you-header">
+                <div class="thank-you-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <div class="thank-you-title">Thank You For Visiting</div>
+            </div>
+            
+            <div class="thank-you-message">
+                <p>Dear Friend,</p>
+                <p>Thank you for taking the time to visit our family website and sharing in our journey. Family is the greatest blessing life offers - a tapestry woven with love, memories, and shared experiences.</p>
+                <p>Each picture, each voice, each memory you’ve seen here holds a piece of our heart. This space was created not just to preserve our memories, but to remind us all of what truly matters—family, love, togetherness, and the quiet moments that often go unspoken.</p>
+                <p>Whether you know us personally or simply stumbled upon our story, we hope it reminded you of your own roots, your own people, your own moments that make life meaningful.</p>
+                <p>Until next time,</p>
+                <div class="family-signature">The Vanumu Family</div>
+            </div>
+        </div>
+        
+        <!-- Maintained the floating hearts for thank you section -->
+        <div class="background-effect thank-you-hearts"></div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="copyright">© 2025 SnapRoots Websites</div>
+            <div class="creator-info">Created with ❤️ by Family Memory Keeper</div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
